@@ -59,6 +59,24 @@ document.addEventListener('DOMContentLoaded', () => {
         'Internal Coordination',
         'Program Reporting'
       ]
+    },
+    'skripsi-manajemen': {
+      category: 'Skripsi S1 Manajemen \u2022 Riset Kuantitatif',
+      title: 'Pengaruh Price Discount dan Display Product terhadap Impulse Buying pada Konsumen Indomaret Menteng Sukabumi',
+      context: 'Skripsi S1 Manajemen \u2022 Universitas Bina Sarana Informatika (2026)',
+      problem:
+        'Temuan studi terdahulu mengenai pengaruh potongan harga (price discount) dan penataan produk (display product) terhadap pembelian spontan (impulse buying) di sektor ritel belum sepenuhnya seragam, sehingga diperlukan pengujian empiris yang objektif untuk memahami perilaku konsumen secara terukur.',
+      solution:
+        'Merancang penelitian kuantitatif berbasis survei kuesioner pada 96 responden menggunakan teknik purposive sampling, melakukan uji validitas, reliabilitas, dan asumsi klasik, lalu menganalisis data melalui regresi linear berganda menggunakan perangkat lunak SPSS.',
+      impact:
+        'Terbukti secara empiris bahwa Price Discount (koefisien 0,449; sig. < 0,001) dan Display Product (koefisien 0,607; sig. < 0,001) berpengaruh positif dan signifikan baik secara parsial maupun simultan (F = 56,938; R\u00b2 = 55%). Membuktikan ketajaman riset kuantitatif, pengolahan survei, dan analisis statistik SPSS yang relevan untuk Employee Engagement Survey maupun People Analytics.',
+      tools: [
+        'SPSS Statistics',
+        'Regresi Linear Berganda',
+        'Desain Kuesioner & Survei (n = 96)',
+        'Uji Validitas & Reliabilitas',
+        'Data-Driven Recommendation'
+      ]
     }
   };
 

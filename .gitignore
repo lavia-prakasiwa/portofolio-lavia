@@ -1,0 +1,8 @@
+# Skripsi / dokumen mentah yang tidak dipublikasikan ke Git
+assets/BAB 1-5 Lavia P with atc.docx
+*.docx
+
+# File sistem & sementara
+.DS_Store
+Thumbs.db
+~$*
